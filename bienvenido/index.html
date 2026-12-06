@@ -2,7 +2,10 @@
 <html lang="es">
   <head>
     <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, viewport-fit=cover"
+    />
     <meta name="theme-color" content="#02151f" />
     <title>Bienvenido a casa - Punto de Encuentro</title>
 
@@ -992,6 +995,7 @@
     <script>
       (() => {
         const WHATSAPP_NUMBER = "5491139106825";
+        const WHATSAPP_NUMBER_PRAYER = "5491168961033";
 
         // 1. Top-layer exit animation detection and fallback for Firefox & Safari
         let supportsDisplayTransition;
@@ -1314,7 +1318,7 @@
             motivo,
           ].join("\n");
 
-          const whatsappUrl = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(message)}`;
+          const whatsappUrl = `https://wa.me/${WHATSAPP_NUMBER_PRAYER}?text=${encodeURIComponent(message)}`;
           const link = document.createElement("a");
           link.href = whatsappUrl;
           link.target = "_blank";
